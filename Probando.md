@@ -20,3 +20,13 @@
 
 #### 8. Empezar la implementación (Importante hacer pruebas)
 
+Módulo 1: Parser
+* Lee el fichero de entrada y generar el JSON, que se almacenará
+* Se divide en tres partes:
+* Submódulo 1: Pasa las preguntas a la estructura intermedia de objetos (Lista)
+* Submódulo 2: Pasa la lista de Preguntas a un JSON
+* Submódulo 3: Guarda el JSON localmente
+
+Módulo 2: Saver
+* Lee el JSON y lo almacena en la base de datos
+
