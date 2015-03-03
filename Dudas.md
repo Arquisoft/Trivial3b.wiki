@@ -1,1 +1,0 @@
-En el diagrama de Componentes y conectores, ¿Cómo explicamos que el JSONOutput y el MongoDBSaver generan un fichero o guardan los datos en la BD?
