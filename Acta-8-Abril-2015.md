@@ -2,6 +2,8 @@ Asistentes
 
 Todos
 
+
+
 Objetivo de la reunión y decisiones tomadas
 
 Revisión del Entregable 2 y se ha probado su funcionalidad
