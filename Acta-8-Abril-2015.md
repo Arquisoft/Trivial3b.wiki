@@ -13,5 +13,6 @@ Fallos a cambiar:
 * Indicar en la parte derecha qué jugador tiene el turno
 * Añadir botón para abandonar partida
 * Añadir alguna historia de usuario más con Cucumber
+* Corregir bugs (Maven)
 
 (Escrito por Sergio Llana Pérez)
