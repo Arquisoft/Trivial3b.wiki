@@ -11,3 +11,4 @@ Esta es la Wiki del proyecto
 * [Acta 25 marzo 2015] (https://github.com/Arquisoft/Trivial3b/wiki/Acta-25-Marzo-2015)
 * [Acta 8 abril 2015] (https://github.com/Arquisoft/Trivial3b/wiki/Acta-8-Abril-2015)
 * [Acta 22 abril 2015] (https://github.com/Arquisoft/Trivial3b/wiki/Acta-22-Abril-2015)
+* [Acta 29 abril 2015] (https://github.com/Arquisoft/Trivial3b/wiki/Acta-29-Abril-2015)
